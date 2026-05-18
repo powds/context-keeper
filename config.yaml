@@ -1,0 +1,43 @@
+# ContextKeeper Configuration
+
+storage:
+  path: ~/.context-keeper/contexts.json
+  max_contexts: 100
+
+auto_save:
+  enabled: true
+  interval_minutes: 30
+  on_git_checkout: true
+  on_context_switch: false
+
+display:
+  show_git_status: true
+  show_branch: true
+  show_files: true
+  color: true
+  date_format: "%Y-%m-%d %H:%M"
+
+git:
+  track_branch: true
+  track_status: true
+  track_recent_files: true
+  recent_file_count: 5
+
+tags:
+  allowed:
+    - bugfix
+    - feature
+    - refactor
+    - documentation
+    - test
+    - devops
+    - backend
+    - frontend
+    - security
+    - performance
+
+notifications:
+  telegram:
+    enabled: false
+    on_save: false
+    on_resume: false
